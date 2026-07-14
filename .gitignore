@@ -1,0 +1,13 @@
+.dart_tool/
+.packages
+build/
+.idea/
+*.iml
+.vscode/
+pubspec.lock
+android/
+ios/
+macos/
+linux/
+windows/
+web/
