@@ -6,5 +6,6 @@ enum ApiState {
   idle,
   loading,
   success,
+  empty,
   error,
 }

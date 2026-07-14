@@ -1,9 +1,14 @@
 import 'package:flutter/material.dart';
+import 'package:hive_flutter/hive_flutter.dart';
 import 'controllers/auth_controller.dart';
 import 'screens/dashboard_screen.dart';
 import 'screens/login_screen.dart';
 
-void main() {
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  // Initializes Hive's local storage location for this platform and opens
+  // the way for CourseLocalDataSource to read/write its cache box.
+  await Hive.initFlutter();
   runApp(const MyApp());
 }
 
